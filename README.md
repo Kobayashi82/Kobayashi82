@@ -10,26 +10,24 @@ I came to software development as a self-taught professional, driven by a need t
 
 I work **independently**, I'm **methodical**, and I don't leave things half-understood. I consistently go well beyond minimum requirements — not out of obligation, but because shallow understanding isn't satisfying to me.
 
-I'm currently focused on **binary security and low-level ELF manipulation**.
-
-**Open to remote opportunities** in systems programming, network engineering, or security-focused roles.
-
 ---
 
 ### 📌 Highlighted Projects
 
 | Project | Description |
 |---------|-------------|
-| **[MattDaemon](/42-School/MattDaemon)** | Daemon with PAM system authentication, pseudo-terminal support, remote shell and logging |
+| **[Music-Hero](/Kobayashi82/Music-Hero)** | Guitar Hero over your desktop: a transparent note highway synced to AIMP, with charts auto-generated from your own MP3s and Wii-guitar support |
+| **[K-Desktop](/Kobayashi82/K-Desktop)** | Full Windows automation suite with global hotkeys, virtual keyboards, screen/audio/video recording and remote UDP control |
 | **[Malloc](/42-School/Malloc)** | Dynamic memory allocator with coalescing, bin management, alignment and the full malloc family |
 | **[Webserv](/42-School/Webserv)** | HTTP server implemented from scratch in C++ with socket and connection management |
-| **[K-Desktop](/Kobayashi82/K-Desktop)** | Full Windows automation suite with global hotkeys, virtual keyboards, screen/audio/video recording and remote UDP control |
-| **[Music-Hero](/Kobayashi82/Music-Hero)** | Guitar Hero over your desktop: a transparent note highway synced to AIMP, with charts auto-generated from your own MP3s and Wii-guitar support |
-| **[ft_shield](/42-School/ft_shield)** | Trojan that installs itself as a system daemon with boot persistence and a password-protected backdoor shell |
+| **[MattDaemon](/42-School/MattDaemon)** | Daemon with PAM system authentication, pseudo-terminal support, remote shell and logging |
+| **[Woody-Woodpacker](/42-School/Woody-Woodpacker)** | ELF binary packer (x86/x86-64) with RC4 encryption, LZSS compression and CRC32 integrity |
+| **[42sh](/42-School/42sh)** | Full POSIX shell aimed at bash-level compatibility, with job control, signals and advanced expansion |
+| **[Taskmaster](/42-School/Taskmaster)** | Supervisor-style process manager with configuration, monitoring and control of multiple processes |
 
 ---
 
-<h2 align="center">All my projects</h2>
+<h2 align="center">My Projects</h2>
 
 ## Shell
 

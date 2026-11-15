@@ -10,26 +10,24 @@ Llegué al desarrollo de software como profesional autodidacta, impulsado por la
 
 Trabajo de forma **independiente**, soy **metódico** y no dejo nada a medias. Voy de forma consistente mucho más allá de los requisitos mínimos, no por obligación, sino porque una comprensión superficial no me satisface.
 
-Actualmente estoy centrado en **seguridad binaria y manipulación de ELF a bajo nivel**.
-
-**Abierto a oportunidades en remoto** en programación de sistemas, ingeniería de redes o puestos orientados a seguridad.
-
 ---
 
 ### 📌 Proyectos destacados
 
 | Proyecto | Descripción |
 |---------|-------------|
-| **[MattDaemon](/42-School/MattDaemon)** | Daemon con autenticación PAM, soporte de pseudo-terminal, shell remota y logging |
+| **[Music-Hero](/Kobayashi82/Music-Hero)** | Guitar Hero sobre tu escritorio: una autopista de notas transparente sincronizada con AIMP, con charts generados automáticamente desde tus MP3 y soporte de guitarra de Wii |
+| **[K-Desktop](/Kobayashi82/K-Desktop)** | Suite completa de automatización de Windows con hotkeys globales, teclados virtuales, grabación de pantalla/audio/vídeo y control UDP remoto |
 | **[Malloc](/42-School/Malloc)** | Allocator de memoria dinámica con coalescencia, gestión de bins, alineación y familia completa de malloc |
 | **[Webserv](/42-School/Webserv)** | Servidor HTTP implementado desde cero en C++ con gestión de sockets y conexiones |
-| **[K-Desktop](/Kobayashi82/K-Desktop)** | Suite completa de automatización de Windows con hotkeys globales, teclados virtuales, grabación de pantalla/audio/vídeo y control UDP remoto |
-| **[Music-Hero](/Kobayashi82/Music-Hero)** | Guitar Hero sobre tu escritorio: una autopista de notas transparente sincronizada con AIMP, con charts generados automáticamente desde tus MP3 y soporte de guitarra de Wii |
-| **[ft_shield](/42-School/ft_shield)** | Troyano que se instala como daemon del sistema con persistencia en el arranque y una shell backdoor protegida por contraseña |
+| **[MattDaemon](/42-School/MattDaemon)** | Daemon con autenticación PAM, soporte de pseudo-terminal, shell remota y logging |
+| **[Woody-Woodpacker](/42-School/Woody-Woodpacker)** | Packer de binarios ELF (x86/x86-64) con cifrado RC4, compresión LZSS e integridad CRC32 |
+| **[42sh](/42-School/42sh)** | Shell POSIX completa con compatibilidad a nivel de bash: control de trabajos, señales y expansión avanzada |
+| **[Taskmaster](/42-School/Taskmaster)** | Gestor de procesos estilo supervisor con configuración, monitorización y control de varios procesos |
 
 ---
 
-<h2 align="center">Todos mis proyectos</h2>
+<h2 align="center">Mis proyectos</h2>
 
 ## Shell
 
