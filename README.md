@@ -75,6 +75,7 @@ I work **independently**, I'm **methodical**, and I don't leave things half-unde
 | Webserv | HTTP server implemented from scratch in C++ with socket and connection management |
 | ft_transcendence | Multiplayer Pong with real-time websockets, authentication and tournament mode |
 | Inception | Docker-based infrastructure with NGINX, WordPress and MariaDB via docker-compose |
+| Cloud-1 | Automated cloud deployment of the Inception stack with Ansible |
 | Inception-of-Things | Kubernetes and GitOps infrastructure using K3s, Argo CD and Vagrant |
 | KobaNet | VPS gateway to your home: wake the PC remotely and reach your self-hosted services over HTTPS with single sign-on |
 
@@ -117,7 +118,6 @@ I work **independently**, I'm **methodical**, and I don't leave things half-unde
 |---------|-------------|
 | ft_nmap | Network scanner with multiple scan types using raw sockets and a custom packet library |
 | ft_traceroute | Network path tracing tool using TTL manipulation and raw sockets |
-| Cloud-1 | Automated cloud deployment of the Inception stack with Ansible |
 | ft_ls | Reimplementation of ls with its main options and sorting |
 | ft_linux | Building a minimal Linux system from scratch (Linux From Scratch): study notes |
 | RetroEmu | Game Boy (DMG) emulator with CPU, PPU and memory mapping |

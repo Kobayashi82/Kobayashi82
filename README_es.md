@@ -75,6 +75,7 @@ Trabajo de forma **independiente**, soy **metódico** y no dejo nada a medias. V
 | Webserv | Servidor HTTP implementado desde cero en C++ con gestión de sockets y conexiones |
 | ft_transcendence | Pong multijugador con websockets en tiempo real, autenticación y modo torneo |
 | Inception | Infraestructura con Docker: NGINX, WordPress y MariaDB mediante docker-compose |
+| Cloud-1 | Despliegue automatizado en la nube del stack de Inception con Ansible |
 | Inception-of-Things | Infraestructura Kubernetes y GitOps con K3s, Argo CD y Vagrant |
 | KobaNet | El VPS como puerta de entrada a casa: enciende el PC en remoto y entra a tus servicios con HTTPS y un único inicio de sesión |
 
@@ -117,7 +118,6 @@ Trabajo de forma **independiente**, soy **metódico** y no dejo nada a medias. V
 |---------|-------------|
 | ft_nmap | Escáner de red con varios tipos de escaneo usando raw sockets y una librería de paquetes propia |
 | ft_traceroute | Herramienta de trazado de rutas de red mediante manipulación de TTL y raw sockets |
-| Cloud-1 | Despliegue automatizado en la nube del stack de Inception con Ansible |
 | ft_ls | Reimplementación de ls con sus opciones principales y ordenación |
 | ft_linux | Construcción de un sistema Linux mínimo desde cero (Linux From Scratch): apuntes de estudio |
 | RetroEmu | Emulador de Game Boy (DMG) con CPU, PPU y mapeo de memoria |
