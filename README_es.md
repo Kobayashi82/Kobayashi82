@@ -1,4 +1,4 @@
-[Read in english](README.md)
+[Read in English](README.md)
 
 # Víctor Javier Zurera del Valle - *Kobayashi82*
 
@@ -16,40 +16,27 @@ Actualmente estoy centrado en **seguridad binaria y manipulación de ELF a bajo 
 
 ---
 
-### 📌 Proyectos Destacados
+### 📌 Proyectos destacados
 
 | Proyecto | Descripción |
 |---------|-------------|
-| [**MattDaemon**](/42-School/MattDaemon) | Daemon con autenticación PAM, soporte de pseudo-terminal, shell remota y logging |
-| [**Malloc**](/42-School/Malloc) | Allocator de memoria dinámica con coalescencia, gestión de bins, alineación y familia completa de malloc |
-| [**Webserv**](/42-School/Webserv) | Servidor HTTP implementado desde cero en C++ con gestión de sockets y conexiones |
-| [**ft_shield**](/42-School/ft_shield) | Troyano que se instala como daemon del sistema con persistencia en el arranque, exponiendo una shell backdoor protegida por contraseña |
-| [**ft_ping**](/42-School/ft_ping) | Herramientas de red construidas desde cero usando raw sockets |
-| [**K-Desktop**](/Kobayashi82/K-Desktop) | Suite completa de automatización Windows con hotkeys globales, teclados virtuales, grabación de pantalla/audio/vídeo y control UDP remoto |
+| **[MattDaemon](/42-School/MattDaemon)** | Daemon con autenticación PAM, soporte de pseudo-terminal, shell remota y logging |
+| **[Malloc](/42-School/Malloc)** | Allocator de memoria dinámica con coalescencia, gestión de bins, alineación y familia completa de malloc |
+| **[Webserv](/42-School/Webserv)** | Servidor HTTP implementado desde cero en C++ con gestión de sockets y conexiones |
+| **[K-Desktop](/Kobayashi82/K-Desktop)** | Suite completa de automatización de Windows con hotkeys globales, teclados virtuales, grabación de pantalla/audio/vídeo y control UDP remoto |
+| **[Music-Hero](/Kobayashi82/Music-Hero)** | Guitar Hero sobre tu escritorio: una autopista de notas transparente sincronizada con AIMP, con charts generados automáticamente desde tus MP3 y soporte de guitarra de Wii |
+| **[ft_shield](/42-School/ft_shield)** | Troyano que se instala como daemon del sistema con persistencia en el arranque y una shell backdoor protegida por contraseña |
 
 ---
 
-### 🚧 En Desarrollo
-
-| Proyecto | Descripción |
-|---------|-------------|
-| [**ft_traceroute**](/42-School-WIP/ft_traceroute) | Herramienta de trazado de ruta de red usando manipulación de TTL y raw sockets |
-| [**ft_nmap**](/42-School-WIP/ft_nmap) | Escáner de red con múltiples tipos de escaneo usando raw sockets y una librería de construcción de paquetes propia |
-| [**Taskmaster**](/42-School/Taskmaster) | Gestor de procesos estilo supervisor con configuración, monitorización y control de múltiples procesos |
-| [**42sh**](/42-School/42sh) | Shell POSIX completa orientada a compatibilidad con bash, incluyendo control de trabajos, manejo de señales y expansión avanzada |
-
----
-
-<br><br>
-
-<h1 align="center">Mis Proyectos</h1>
+<h2 align="center">Todos mis proyectos</h2>
 
 ## Shell
 
 | Proyecto | Descripción |
 |---------|-------------|
-| [42sh](/42-School/42sh) | Shell POSIX completa orientada a compatibilidad con bash, incluyendo control de trabajos, manejo de señales y expansión avanzada |
-| [Minishell](/42-School/Minishell) | Shell minimalista similar a bash con pipes, redirecciones y gestión de entorno |
+| [42sh](/42-School/42sh) | Shell POSIX completa con compatibilidad a nivel de bash: control de trabajos, señales y expansión avanzada |
+| [Minishell](/42-School/Minishell) | Shell minimalista estilo bash con pipes, redirecciones y gestión del entorno |
 
 ## Memoria
 
@@ -62,9 +49,9 @@ Actualmente estoy centrado en **seguridad binaria y manipulación de ELF a bajo 
 
 | Proyecto | Descripción |
 |---------|-------------|
-| [Taskmaster](/42-School/Taskmaster) | Gestor de procesos estilo supervisor con configuración, monitorización y control de múltiples procesos |
+| [Taskmaster](/42-School/Taskmaster) | Gestor de procesos estilo supervisor con configuración, monitorización y control de varios procesos |
 | [ft_select](/42-School/ft_select) | Menú de selección interactivo en terminal usando modo raw y secuencias de escape |
-| [ft_script](/42-School/ft_script) | Grabador de sesiones de terminal que captura entrada y salida en un archivo |
+| [ft_script](/42-School/ft_script) | Grabador de sesiones de terminal que captura entrada y salida a un fichero |
 | [ft_nm](/42-School/ft_nm) | Analizador de símbolos ELF que reimplementa nm para binarios de 32 y 64 bits |
 
 ## Seguridad
@@ -72,52 +59,67 @@ Actualmente estoy centrado en **seguridad binaria y manipulación de ELF a bajo 
 | Proyecto | Descripción |
 |---------|-------------|
 | [MattDaemon](/42-School/MattDaemon) | Daemon con autenticación PAM, soporte de pseudo-terminal, shell remota y logging |
-| [Woody-Woodpacker](/42-School/Woody-Woodpacker) | Packer de binarios ELF con soporte x86 y x86-64, cifrado RC4, compresión LZSS y verificación de integridad CRC32 |
-| [ft_shield](/42-School/ft_shield) | Troyano que se instala como daemon del sistema con persistencia en el arranque, exponiendo una shell backdoor protegida por contraseña |
+| [Woody-Woodpacker](/42-School/Woody-Woodpacker) | Packer de binarios ELF (x86/x86-64) con cifrado RC4, compresión LZSS e integridad CRC32 |
+| [ft_shield](/42-School/ft_shield) | Troyano que se instala como daemon del sistema con persistencia en el arranque y una shell backdoor protegida por contraseña |
 | [ft_ssl](/42-School/ft_ssl) | Kit de criptografía que reimplementa algoritmos de digest y cifrados simétricos |
 
 ## Red
 
 | Proyecto | Descripción |
 |---------|-------------|
-| [ft_ping](/42-School/ft_ping) | Herramientas de red construidas desde cero usando raw sockets |
-| [ft_traceroute](/42-School-WIP/ft_traceroute) | Herramienta de trazado de ruta de red usando manipulación de TTL y raw sockets |
-| [ft_nmap](/42-School-WIP/ft_nmap) | Escáner de red con múltiples tipos de escaneo usando raw sockets y una librería de construcción de paquetes propia |
-| [ft_malcolm](/42-School/ft_malcolm) | Herramienta de ARP spoofing para interceptar tráfico entre dos hosts en red local |
+| [ft_ping](/42-School/ft_ping) | Herramienta de red construida desde cero usando raw sockets |
+| [ft_malcolm](/42-School/ft_malcolm) | Herramienta de ARP spoofing para interceptar tráfico entre dos hosts de una red local |
+
+## Servidor e infraestructura
+
+| Proyecto | Descripción |
+|---------|-------------|
+| [Webserv](/42-School/Webserv) | Servidor HTTP implementado desde cero en C++ con gestión de sockets y conexiones |
+| [ft_transcendence](/42-School/ft_transcendence) | Pong multijugador con websockets en tiempo real, autenticación y modo torneo |
+| [Inception](/42-School/Inception) | Infraestructura con Docker: NGINX, WordPress y MariaDB mediante docker-compose |
+| [Inception-of-Things](/42-School/Inception-of-Things) | Infraestructura Kubernetes y GitOps con K3s, Argo CD y Vagrant |
+| [KobaNet](/Kobayashi82/KobaNet) | El VPS como puerta de entrada a casa: enciende el PC en remoto y entra a tus servicios con HTTPS y un único inicio de sesión |
 
 ## Librerías
 
 | Proyecto | Descripción |
 |---------|-------------|
-| [Libasm](/42-School/Libasm) | Funciones estándar de la librería C reimplementadas en ensamblador x86-64 |
-| [Libft](/42-School/Libft) | Librería C personal con funciones de string, memoria, listas y utilidades de I/O |
+| [Libasm](/42-School/Libasm) | Funciones de la librería estándar de C reimplementadas en ensamblador x86-64 |
+| [Libft](/42-School/Libft) | Librería personal en C con utilidades de cadenas, memoria, listas y E/S |
 | [ft_packet](/42-School/ft_packet) | Librería de bajo nivel para construir y parsear paquetes de red en crudo |
 
-## Servidor
+## Common Core
 
 | Proyecto | Descripción |
 |---------|-------------|
-| [ProjectAI](/Kobayashi82/KobaNet) | Dashboard de homelab self-hosted que agrega servicios entre VPS, PC local y Raspberry Pi |
-| [Webserv](/42-School/Webserv) | Servidor HTTP implementado desde cero en C++ con gestión de sockets y conexiones |
-| [ft_transcendence](/42-School/ft_transcendence) | Juego multijugador de Pong con websockets en tiempo real, autenticación y modo torneo |
-| [Inception](/42-School/Inception) | Infraestructura basada en Docker con NGINX, WordPress y MariaDB orquestada con docker-compose |
-| [Inception-of-Things](/42-School/Inception-of-Things) | Infraestructura Kubernetes y GitOps usando K3s, Argo CD y Vagrant |
+| [Common-Core](/42-School/Common-Core) | Los proyectos entregados y validados del Common Core de 42 |
 
-## Windows
+## Windows y escritorio
 
 | Proyecto | Descripción |
 |---------|-------------|
-| [K-Desktop](/Kobayashi82/K-Desktop) | Suite completa de automatización Windows con hotkeys globales, teclados virtuales, grabación de pantalla/audio/vídeo y control UDP remoto |
+| [K-Desktop](/Kobayashi82/K-Desktop) | Suite completa de automatización de Windows con hotkeys globales, teclados virtuales, grabación de pantalla/audio/vídeo y control UDP remoto |
 | [K-Movies](/Kobayashi82/K-Movies) | Gestor de biblioteca de películas local con descarga de metadatos e integración de reproducción |
-| [Tinky-Winkey](/42-School/Tinky-Winkey) | Servicio Windows que implementa un keylogger con operación silenciosa en segundo plano |
-| [K-WAYD](/Kobayashi82/K-WAYD) | Monitor de actividad remoto que rastrea y reporta la actividad del usuario por red |
+| [Music-Hero](/Kobayashi82/Music-Hero) | Guitar Hero sobre tu escritorio: una autopista de notas transparente sincronizada con AIMP, con charts generados automáticamente desde tus MP3 y soporte de guitarra de Wii |
+| [KobaWeb](/Kobayashi82/KobaWeb) | Panel web personal de enlaces y servicios, servido en local |
+| [Tinky-Winkey](/42-School/Tinky-Winkey) | Servicio de Windows que implementa un keylogger con operación silenciosa en segundo plano |
+| [K-WAYD](/Kobayashi82/K-WAYD) | Monitor de actividad remota que registra y reporta la actividad del usuario por la red |
 
 ## MSFS 2020
 
 | Proyecto | Descripción |
 |---------|-------------|
-| [AutoTrim](/Kobayashi82/AutoTrim) | Controlador automático de trim para MSFS 2020 que mantiene estabilidad de cabeceo sin input |
-| [LaunchManager](/Kobayashi82/LaunchManager) | Lanzador y gestor de aplicaciones para herramientas complementarias de MSFS 2020 |
+| [AutoTrim](/Kobayashi82/AutoTrim) | Controlador de trim automático para MSFS 2020 que mantiene la estabilidad de cabeceo sin intervención |
+| [LaunchManager](/Kobayashi82/LaunchManager) | Lanzador y gestor de aplicaciones complementarias para MSFS 2020 |
 | [GeoCam](/Kobayashi82/GeoCam) | Herramienta de capturas para MSFS 2020 que incrusta coordenadas GPS en los metadatos de la imagen |
 
----
+## En curso
+
+| Proyecto | Descripción |
+|---------|-------------|
+| [ft_nmap](/42-School-WIP/ft_nmap) | Escáner de red con varios tipos de escaneo usando raw sockets y una librería de paquetes propia |
+| [ft_traceroute](/42-School-WIP/ft_traceroute) | Herramienta de trazado de rutas de red mediante manipulación de TTL y raw sockets |
+| [Cloud-1](/42-School-WIP/Cloud-1) | Despliegue automatizado en la nube del stack de Inception con Ansible |
+| [ft_ls](/42-School-WIP/ft_ls) | Reimplementación de ls con sus opciones principales y ordenación |
+| [ft_linux](/42-School-WIP/ft_linux) | Construcción de un sistema Linux mínimo desde cero (Linux From Scratch): apuntes de estudio |
+| [RetroEmu](/42-School-WIP/RetroEmu) | Emulador de Game Boy (DMG) con CPU, PPU y mapeo de memoria |
