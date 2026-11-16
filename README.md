@@ -34,14 +34,12 @@ I work **independently**, I'm **methodical**, and I don't leave things half-unde
 | Project | Description |
 |---------|-------------|
 | 42sh | Full POSIX shell aimed at bash-level compatibility, with job control, signals and advanced expansion |
-| Minishell | Minimalistic bash-like shell with pipes, redirections and environment management |
 
 ## Memory
 
 | Project | Description |
 |---------|-------------|
 | Malloc | Dynamic memory allocator with coalescing, bin management, alignment and the full malloc family |
-| MemSafe | Memory safety wrapper for detecting leaks and invalid accesses at runtime |
 
 ## System
 
@@ -66,25 +64,16 @@ I work **independently**, I'm **methodical**, and I don't leave things half-unde
 |---------|-------------|
 | ft_ping | Network tool built from scratch using raw sockets |
 | ft_malcolm | ARP spoofing tool for intercepting traffic between two hosts on a local network |
+| ft_packet | Low-level library for constructing and parsing raw network packets |
 
 ## Server & Infrastructure
 
 | Project | Description |
 |---------|-------------|
 | Webserv | HTTP server implemented from scratch in C++ with socket and connection management |
-| ft_transcendence | Multiplayer Pong with real-time websockets, authentication and tournament mode |
-| Inception | Docker-based infrastructure with NGINX, WordPress and MariaDB via docker-compose |
 | Cloud-1 | Automated cloud deployment of the Inception stack with Ansible |
 | Inception-of-Things | Kubernetes and GitOps infrastructure using K3s, Argo CD and Vagrant |
 | KobaNet | VPS gateway to your home: wake the PC remotely and reach your self-hosted services over HTTPS with single sign-on |
-
-## Libraries
-
-| Project | Description |
-|---------|-------------|
-| Libasm | Standard C library functions reimplemented in x86-64 assembly |
-| Libft | Personal C library with string, memory, list and I/O utility functions |
-| ft_packet | Low-level library for constructing and parsing raw network packets |
 
 ## Emulation
 

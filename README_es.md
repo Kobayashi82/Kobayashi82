@@ -34,14 +34,12 @@ Trabajo de forma **independiente**, soy **metódico** y no dejo nada a medias. V
 | Proyecto | Descripción |
 |---------|-------------|
 | 42sh | Shell POSIX completa con compatibilidad a nivel de bash: control de trabajos, señales y expansión avanzada |
-| Minishell | Shell minimalista estilo bash con pipes, redirecciones y gestión del entorno |
 
 ## Memoria
 
 | Proyecto | Descripción |
 |---------|-------------|
 | Malloc | Allocator de memoria dinámica con coalescencia, gestión de bins, alineación y familia completa de malloc |
-| MemSafe | Wrapper de seguridad de memoria para detectar fugas y accesos inválidos en tiempo de ejecución |
 
 ## Sistema
 
@@ -66,25 +64,16 @@ Trabajo de forma **independiente**, soy **metódico** y no dejo nada a medias. V
 |---------|-------------|
 | ft_ping | Herramienta de red construida desde cero usando raw sockets |
 | ft_malcolm | Herramienta de ARP spoofing para interceptar tráfico entre dos hosts de una red local |
+| ft_packet | Librería de bajo nivel para construir y parsear paquetes de red en crudo |
 
 ## Servidor e infraestructura
 
 | Proyecto | Descripción |
 |---------|-------------|
 | Webserv | Servidor HTTP implementado desde cero en C++ con gestión de sockets y conexiones |
-| ft_transcendence | Pong multijugador con websockets en tiempo real, autenticación y modo torneo |
-| Inception | Infraestructura con Docker: NGINX, WordPress y MariaDB mediante docker-compose |
 | Cloud-1 | Despliegue automatizado en la nube del stack de Inception con Ansible |
 | Inception-of-Things | Infraestructura Kubernetes y GitOps con K3s, Argo CD y Vagrant |
 | KobaNet | El VPS como puerta de entrada a casa: enciende el PC en remoto y entra a tus servicios con HTTPS y un único inicio de sesión |
-
-## Librerías
-
-| Proyecto | Descripción |
-|---------|-------------|
-| Libasm | Funciones de la librería estándar de C reimplementadas en ensamblador x86-64 |
-| Libft | Librería personal en C con utilidades de cadenas, memoria, listas y E/S |
-| ft_packet | Librería de bajo nivel para construir y parsear paquetes de red en crudo |
 
 ## Emulación
 
