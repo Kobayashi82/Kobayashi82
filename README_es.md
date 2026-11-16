@@ -1,7 +1,5 @@
 [Read in English](README.md)
 
-<h2 align="center">Mis proyectos</h2>
-
 ## Personales
 
 | Proyecto | Descripción |
