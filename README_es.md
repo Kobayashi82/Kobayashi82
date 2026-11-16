@@ -8,7 +8,6 @@
 | GeoCam | Herramienta de capturas para MSFS 2020 que incrusta coordenadas GPS en los metadatos de la imagen |
 | K-Desktop | Suite de automatización de Windows: hotkeys globales, teclados virtuales, grabación y control remoto |
 | K-Movies | Gestor de biblioteca de películas local con descarga de metadatos e integración de reproducción |
-| K-WAYD | Monitor de actividad remota que registra y reporta la actividad del usuario por la red |
 | KobaNet | El VPS como puerta de entrada a casa: enciende el PC en remoto y entra a tus servicios con HTTPS y un único inicio de sesión |
 | KobaWeb | Panel web personal de enlaces y servicios, servido en local |
 | Launch Manager | Lanzador y gestor de aplicaciones complementarias para MSFS 2020 |
