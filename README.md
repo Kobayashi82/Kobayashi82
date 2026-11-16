@@ -59,7 +59,6 @@ I work **independently**, I'm **methodical**, and I don't leave things half-unde
 | MattDaemon | Daemon with PAM system authentication, pseudo-terminal support, remote shell and logging |
 | Woody-Woodpacker | ELF binary packer (x86/x86-64) with RC4 encryption, LZSS compression and CRC32 integrity |
 | ft_shield | Trojan that installs itself as a system daemon with boot persistence and a password-protected backdoor shell |
-| ft_ssl | Cryptography toolkit reimplementing digest algorithms and symmetric ciphers |
 
 ## Network
 

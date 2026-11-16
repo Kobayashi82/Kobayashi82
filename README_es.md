@@ -59,7 +59,6 @@ Trabajo de forma **independiente**, soy **metódico** y no dejo nada a medias. V
 | MattDaemon | Daemon con autenticación PAM, soporte de pseudo-terminal, shell remota y logging |
 | Woody-Woodpacker | Packer de binarios ELF (x86/x86-64) con cifrado RC4, compresión LZSS e integridad CRC32 |
 | ft_shield | Troyano que se instala como daemon del sistema con persistencia en el arranque y una shell backdoor protegida por contraseña |
-| ft_ssl | Kit de criptografía que reimplementa algoritmos de digest y cifrados simétricos |
 
 ## Red
 
