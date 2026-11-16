@@ -87,6 +87,12 @@ I work **independently**, I'm **methodical**, and I don't leave things half-unde
 | Libft | Personal C library with string, memory, list and I/O utility functions |
 | ft_packet | Low-level library for constructing and parsing raw network packets |
 
+## Emulation
+
+| Project | Description |
+|---------|-------------|
+| RetroEmu | Game Boy (DMG) emulator with CPU, PPU and memory mapping |
+
 ## Common Core
 
 | Project | Description |
@@ -111,13 +117,3 @@ I work **independently**, I'm **methodical**, and I don't leave things half-unde
 | AutoTrim | Automatic trim controller for MSFS 2020 that keeps pitch stable without input |
 | LaunchManager | Launcher and manager for MSFS 2020 companion tools |
 | GeoCam | Screenshot tool for MSFS 2020 that embeds GPS coordinates into image metadata |
-
-## In progress
-
-| Project | Description |
-|---------|-------------|
-| ft_nmap | Network scanner with multiple scan types using raw sockets and a custom packet library |
-| ft_traceroute | Network path tracing tool using TTL manipulation and raw sockets |
-| ft_ls | Reimplementation of ls with its main options and sorting |
-| ft_linux | Building a minimal Linux system from scratch (Linux From Scratch): study notes |
-| RetroEmu | Game Boy (DMG) emulator with CPU, PPU and memory mapping |

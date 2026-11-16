@@ -87,6 +87,12 @@ Trabajo de forma **independiente**, soy **metódico** y no dejo nada a medias. V
 | Libft | Librería personal en C con utilidades de cadenas, memoria, listas y E/S |
 | ft_packet | Librería de bajo nivel para construir y parsear paquetes de red en crudo |
 
+## Emulación
+
+| Proyecto | Descripción |
+|---------|-------------|
+| RetroEmu | Emulador de Game Boy (DMG) con CPU, PPU y mapeo de memoria |
+
 ## Common Core
 
 | Proyecto | Descripción |
@@ -111,13 +117,3 @@ Trabajo de forma **independiente**, soy **metódico** y no dejo nada a medias. V
 | AutoTrim | Controlador de trim automático para MSFS 2020 que mantiene la estabilidad de cabeceo sin intervención |
 | LaunchManager | Lanzador y gestor de aplicaciones complementarias para MSFS 2020 |
 | GeoCam | Herramienta de capturas para MSFS 2020 que incrusta coordenadas GPS en los metadatos de la imagen |
-
-## En curso
-
-| Proyecto | Descripción |
-|---------|-------------|
-| ft_nmap | Escáner de red con varios tipos de escaneo usando raw sockets y una librería de paquetes propia |
-| ft_traceroute | Herramienta de trazado de rutas de red mediante manipulación de TTL y raw sockets |
-| ft_ls | Reimplementación de ls con sus opciones principales y ordenación |
-| ft_linux | Construcción de un sistema Linux mínimo desde cero (Linux From Scratch): apuntes de estudio |
-| RetroEmu | Emulador de Game Boy (DMG) con CPU, PPU y mapeo de memoria |
