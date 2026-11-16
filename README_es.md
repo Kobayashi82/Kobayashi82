@@ -99,7 +99,7 @@ Trabajo de forma **independiente**, soy **metódico** y no dejo nada a medias. V
 |---------|-------------|
 | Common-Core | Los proyectos entregados y validados del Common Core de 42 |
 
-## Windows y escritorio
+## Windows
 
 | Proyecto | Descripción |
 |---------|-------------|

@@ -99,7 +99,7 @@ I work **independently**, I'm **methodical**, and I don't leave things half-unde
 |---------|-------------|
 | Common-Core | The projects submitted and validated for the 42 Common Core |
 
-## Windows & Desktop
+## Windows
 
 | Project | Description |
 |---------|-------------|
