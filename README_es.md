@@ -2,31 +2,6 @@
 
 # Víctor Javier Zurera del Valle - *Kobayashi82*
 
-## Sobre mí
-
-Soy desarrollador C/C++ especializado en **programación de sistemas y de red**, formado en **42 Málaga**: una escuela de ingeniería basada en proyectos, sin profesores, sin clases y sin instrucción guiada.
-
-Llegué al desarrollo de software como profesional autodidacta, impulsado por la necesidad de entender cómo funcionan las cosas al nivel más bajo. No solo cómo usarlas, sino cómo están construidas, por qué se comportan como lo hacen y qué ocurre cuando las llevas al límite.
-
-Trabajo de forma **independiente**, soy **metódico** y no dejo nada a medias. Voy de forma consistente mucho más allá de los requisitos mínimos, no por obligación, sino porque una comprensión superficial no me satisface.
-
----
-
-### 📌 Proyectos destacados
-
-| Proyecto | Descripción |
-|---------|-------------|
-| **Music-Hero** | Guitar Hero sobre tu escritorio: una autopista de notas transparente sincronizada con AIMP, con charts generados automáticamente desde tus MP3 y soporte de guitarra de Wii |
-| **K-Desktop** | Suite completa de automatización de Windows con hotkeys globales, teclados virtuales, grabación de pantalla/audio/vídeo y control UDP remoto |
-| **Malloc** | Allocator de memoria dinámica con coalescencia, gestión de bins, alineación y familia completa de malloc |
-| **Webserv** | Servidor HTTP implementado desde cero en C++ con gestión de sockets y conexiones |
-| **MattDaemon** | Daemon con autenticación PAM, soporte de pseudo-terminal, shell remota y logging |
-| **Woody-Woodpacker** | Packer de binarios ELF (x86/x86-64) con cifrado RC4, compresión LZSS e integridad CRC32 |
-| **42sh** | Shell POSIX completa con compatibilidad a nivel de bash: control de trabajos, señales y expansión avanzada |
-| **Taskmaster** | Gestor de procesos estilo supervisor con configuración, monitorización y control de varios procesos |
-
----
-
 <h2 align="center">Mis proyectos</h2>
 
 ## Personales

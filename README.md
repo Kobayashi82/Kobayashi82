@@ -2,31 +2,6 @@
 
 # Víctor Javier Zurera del Valle - *Kobayashi82*
 
-## About Me
-
-I'm a C/C++ developer specializing in **systems and network programming**, trained at **42 Málaga**: a project-based engineering school with no teachers, no lectures, and no guided instruction.
-
-I came to software development as a self-taught professional, driven by a need to understand how things work at the lowest level. Not just how to use them — how they're built, why they behave the way they do, and what happens when you push them to their limits.
-
-I work **independently**, I'm **methodical**, and I don't leave things half-understood. I consistently go well beyond minimum requirements — not out of obligation, but because shallow understanding isn't satisfying to me.
-
----
-
-### 📌 Highlighted Projects
-
-| Project | Description |
-|---------|-------------|
-| **Music-Hero** | Guitar Hero over your desktop: a transparent note highway synced to AIMP, with charts auto-generated from your own MP3s and Wii-guitar support |
-| **K-Desktop** | Full Windows automation suite with global hotkeys, virtual keyboards, screen/audio/video recording and remote UDP control |
-| **Malloc** | Dynamic memory allocator with coalescing, bin management, alignment and the full malloc family |
-| **Webserv** | HTTP server implemented from scratch in C++ with socket and connection management |
-| **MattDaemon** | Daemon with PAM system authentication, pseudo-terminal support, remote shell and logging |
-| **Woody-Woodpacker** | ELF binary packer (x86/x86-64) with RC4 encryption, LZSS compression and CRC32 integrity |
-| **42sh** | Full POSIX shell aimed at bash-level compatibility, with job control, signals and advanced expansion |
-| **Taskmaster** | Supervisor-style process manager with configuration, monitoring and control of multiple processes |
-
----
-
 <h2 align="center">My Projects</h2>
 
 ## Personal
