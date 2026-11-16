@@ -8,13 +8,13 @@
 |---------|-------------|
 | AutoTrim | Automatic trim controller for MSFS 2020 that keeps pitch stable without input |
 | GeoCam | Screenshot tool for MSFS 2020 that embeds GPS coordinates into image metadata |
-| K-Desktop | Full Windows automation suite with global hotkeys, virtual keyboards, screen/audio/video recording and remote UDP control |
+| K-Desktop | Windows automation suite: global hotkeys, virtual keyboards, recording and remote control |
 | K-Movies | Local movie library manager with metadata fetching and playback integration |
 | K-WAYD | Remote activity monitor that tracks and reports user activity over the network |
 | KobaNet | VPS gateway to your home: wake the PC remotely and reach your self-hosted services over HTTPS with single sign-on |
 | KobaWeb | Personal web dashboard of links and services, served locally |
 | LaunchManager | Launcher and manager for MSFS 2020 companion tools |
-| Music-Hero | Guitar Hero over your desktop: a transparent note highway synced to AIMP, with charts auto-generated from your own MP3s and Wii-guitar support |
+| Music-Hero | Guitar Hero over your desktop, synced to AIMP, with charts generated from your MP3s |
 
 ## 42 School
 

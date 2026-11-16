@@ -8,13 +8,13 @@
 |---------|-------------|
 | AutoTrim | Controlador de trim automático para MSFS 2020 que mantiene la estabilidad de cabeceo sin intervención |
 | GeoCam | Herramienta de capturas para MSFS 2020 que incrusta coordenadas GPS en los metadatos de la imagen |
-| K-Desktop | Suite completa de automatización de Windows con hotkeys globales, teclados virtuales, grabación de pantalla/audio/vídeo y control UDP remoto |
+| K-Desktop | Suite de automatización de Windows: hotkeys globales, teclados virtuales, grabación y control remoto |
 | K-Movies | Gestor de biblioteca de películas local con descarga de metadatos e integración de reproducción |
 | K-WAYD | Monitor de actividad remota que registra y reporta la actividad del usuario por la red |
 | KobaNet | El VPS como puerta de entrada a casa: enciende el PC en remoto y entra a tus servicios con HTTPS y un único inicio de sesión |
 | KobaWeb | Panel web personal de enlaces y servicios, servido en local |
 | LaunchManager | Lanzador y gestor de aplicaciones complementarias para MSFS 2020 |
-| Music-Hero | Guitar Hero sobre tu escritorio: una autopista de notas transparente sincronizada con AIMP, con charts generados automáticamente desde tus MP3 y soporte de guitarra de Wii |
+| Music-Hero | Guitar Hero sobre tu escritorio, sincronizado con AIMP y con charts generados desde tus MP3 |
 
 ## 42 School
 
