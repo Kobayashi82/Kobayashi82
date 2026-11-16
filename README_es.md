@@ -1,7 +1,5 @@
 [Read in English](README.md)
 
-# Víctor Javier Zurera del Valle - *Kobayashi82*
-
 <h2 align="center">Mis proyectos</h2>
 
 ## Personales
