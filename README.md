@@ -11,7 +11,7 @@
 | K-WAYD | Remote activity monitor that tracks and reports user activity over the network |
 | KobaNet | VPS gateway to your home: wake the PC remotely and reach your self-hosted services over HTTPS with single sign-on |
 | KobaWeb | Personal web dashboard of links and services, served locally |
-| LaunchManager | Launcher and manager for MSFS 2020 companion tools |
+| Launch Manager | Launcher and manager for MSFS 2020 companion tools |
 | Mission Control | Remote control of Kerbal Space Program from the browser: telemetry, orbital map and autopilots |
 | Music Hero | Guitar Hero over your desktop, synced to AIMP, with charts generated from your MP3s |
 
