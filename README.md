@@ -31,7 +31,6 @@
 | Inception of Things | Kubernetes and GitOps infrastructure using K3s, Argo CD and Vagrant |
 | Malloc | Dynamic memory allocator with coalescing, bin management, alignment and the full malloc family |
 | MattDaemon | Daemon with PAM system authentication, pseudo-terminal support, remote shell and logging |
-| RetroEmu | Game Boy (DMG) emulator with CPU, PPU and memory mapping |
 | Taskmaster | Supervisor-style process manager with configuration, monitoring and control of multiple processes |
 | Tinky Winkey | Windows service implementing a keylogger with silent background operation |
 | Webserv | HTTP server implemented from scratch in C++ with socket and connection management |
