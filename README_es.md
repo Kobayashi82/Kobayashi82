@@ -11,6 +11,7 @@
 | K-Movies | Gestor de biblioteca de películas local con descarga de metadatos e integración de reproducción |
 | KobaNet | El VPS como puerta de entrada a casa: enciende el PC en remoto y entra a tus servicios con HTTPS y un único inicio de sesión |
 | KobaWeb | Panel web personal de enlaces y servicios, servido en local |
+| Lander | Mascota de escritorio: un módulo lunar que vive sobre tus ventanas, con física real |
 | Launch Manager | Lanzador y gestor de aplicaciones complementarias para MSFS 2020 |
 | Mission Control | Control remoto de Kerbal Space Program desde el navegador: telemetría, mapa orbital y pilotos automáticos |
 | MSFS Hub | Web de apoyo para MSFS con checklists, manuales, cartas de aeropuertos y herramientas |
