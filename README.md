@@ -12,6 +12,7 @@
 | KobaWeb | Personal web dashboard of links and services, served locally |
 | Launch Manager | Launcher and manager for MSFS 2020 companion tools |
 | Mission Control | Remote control of Kerbal Space Program from the browser: telemetry, orbital map and autopilots |
+| MSFS Hub | Companion website for Microsoft Flight Simulator: aircraft checklists, avionics guides, manuals, airport charts and flight tools |
 | Music Hero | Guitar Hero over your desktop, synced to AIMP, with charts generated from your MP3s |
 
 ## 42 School
