@@ -5,6 +5,7 @@
 | Project | Description |
 |---------|-------------|
 | AutoTrim | Automatic trim controller for MSFS 2020 that keeps pitch stable without input |
+| Dictator | Offline voice dictation into a document for Windows, with on-device transcription and LLM correction, designed for older people |
 | GeoCam | Screenshot tool for MSFS 2020 that embeds GPS coordinates into image metadata |
 | K-Desktop | Windows automation suite: global hotkeys, virtual keyboards, recording and remote control |
 | K-Movies | Local movie library manager with metadata fetching and playback integration |
