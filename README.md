@@ -9,6 +9,7 @@
 | GeoCam | Screenshot tool for MSFS 2020 that embeds GPS coordinates into image metadata |
 | K-Desktop | Windows automation suite: global hotkeys, virtual keyboards, recording and remote control |
 | K-Movies | Local movie library manager with metadata fetching and playback integration |
+| K-Scale | Rowenta Goodvibes scale on Windows: Bluetooth weigh-ins and body composition |
 | KobaNet | VPS gateway to your home: wake the PC remotely and reach your self-hosted services over HTTPS with single sign-on |
 | KobaWeb | Personal web dashboard of links and services, served locally |
 | Lander | Desktop pet: a lunar lander that lives on your windows, with real landing physics |
