@@ -17,6 +17,7 @@
 | Mission Control | Remote control of Kerbal Space Program from the browser: telemetry, orbital map and autopilots |
 | MSFS Hub | Companion website for MSFS with checklists, manuals, airport charts and flight tools |
 | Music Hero | Guitar Hero over your desktop, synced to AIMP, with charts generated from your MP3s |
+| Radio Slop | Radio station generated locally by AI: host, news and original songs |
 
 ## 42 School
 
