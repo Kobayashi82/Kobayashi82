@@ -11,7 +11,6 @@
 | K-Movies | Movie catalog with a player, TMDb and Letterboxd |
 | K-Scale | Rowenta Goodvibes scale on Windows over Bluetooth |
 | KobaNet | Your VPS as the front door: wake the PC and reach your services |
-| KobaWeb | Personal web dashboard of links and services, served locally |
 | Lander | Desktop pet: a lunar lander that lands on your windows |
 | Launch Manager | Program launcher for MSFS 2020 (in progress) |
 | Mission Control | Remote control of Kerbal Space Program from the browser |
