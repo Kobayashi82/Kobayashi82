@@ -6,6 +6,7 @@
 | --- | --- |
 | AutoTrim | Automatic trim for MSFS 2020 with Arduino (in progress) |
 | Dictator | Offline voice dictation for Windows |
+| Echo | Local AI companion with a face, voice and conversation |
 | GeoCam | GeoShot screenshots (MSFS 2020) to KML/KMZ for Google Earth |
 | K-Desktop | Windows automation: shortcuts, macros, menus and voice |
 | K-Movies | Movie catalog with a player, TMDb and Letterboxd |
