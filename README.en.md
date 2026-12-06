@@ -4,7 +4,7 @@
 
 | Project | Description |
 | --- | --- |
-| AutoTrim | Automatic trim for MSFS 2020 with Arduino (in progress) |
+| AutoTrim | Automatic trim for MSFS 2020 with Arduino (in development) |
 | Dictator | Offline voice dictation for Windows |
 | Echo | Local AI companion with a face, voice and conversation |
 | GeoCam | GeoShot screenshots (MSFS 2020) to KML/KMZ for Google Earth |
@@ -14,8 +14,8 @@
 | K-Scale | Rowenta Goodvibes scale on Windows over Bluetooth |
 | KobaNet | Your VPS as the front door: wake the PC and reach your services |
 | Lander | Desktop pet: a lunar lander that lands on your windows |
-| Launch Manager | Program launcher for MSFS 2020 (in progress) |
-| Mission Control | Remote control of Kerbal Space Program from the browser |
+| Launch Manager | Program launcher for MSFS 2020 (in development) |
+| Mission Control | Remote control of Kerbal Space Program from the browser (in development) |
 | MSFS Hub | Companion website for flying in MSFS: checklists, manuals and charts |
 | Music Hero | Guitar Hero on your desktop with the songs you already have |
 | Radio Slop | Radio station generated locally by AI |

@@ -15,7 +15,7 @@
 | KobaNet | El VPS como puerta de casa: encender el PC y entrar a tus servicios |
 | Lander | Mascota de escritorio: un módulo lunar que aterriza en tus ventanas |
 | Launch Manager | Lanzador de programas para MSFS 2020 (en desarrollo) |
-| Mission Control | Control remoto de Kerbal Space Program desde el navegador |
+| Mission Control | Control remoto de Kerbal Space Program desde el navegador (en desarrollo) |
 | MSFS Hub | Web de apoyo para volar en MSFS: checklists, manuales y cartas |
 | Music Hero | Guitar Hero sobre tu escritorio con las canciones que ya tienes |
 | Radio Slop | Emisora de radio generada en local por IA |
