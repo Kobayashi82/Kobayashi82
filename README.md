@@ -17,6 +17,7 @@
 | MSFS Hub | Web de apoyo para volar en MSFS: checklists, manuales y cartas |
 | Music Hero | Guitar Hero sobre tu escritorio con las canciones que ya tienes |
 | Radio Slop | Emisora de radio generada en local por IA |
+| Silicon Reef | Acuario realista donde cada pez es un proceso de tu PC (en desarrollo) |
 | SteamlessController | Fork: el Steam Controller como mando normal, sin Steam |
 
 ## 42 School
