@@ -9,6 +9,7 @@
 | Dictator | Offline voice dictation for Windows |
 | Echo | Local AI companion with a face, voice and conversation |
 | GeoCam | GeoShot screenshots (MSFS 2020) to KML/KMZ for Google Earth |
+| GPU Swap | GPU turns for the AI programs on your PC (in development) |
 | K-Desktop | Windows automation: shortcuts, macros, menus and voice |
 | K-Movies | Movie catalog with a player, TMDb and Letterboxd |
 | K-Radar | Friend radar for Android: where they are and an alert when they're close (in development) |
