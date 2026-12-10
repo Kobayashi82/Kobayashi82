@@ -8,7 +8,6 @@
 | AutoTrim | Automatic trim for MSFS 2020 with Arduino (in development) |
 | Dictator | Offline voice dictation for Windows |
 | Echo | Local AI companion with a face, voice and conversation |
-| GeoCam | GeoShot screenshots (MSFS 2020) to KML/KMZ for Google Earth |
 | GPU Swap | GPU turns for the AI programs on your PC (in development) |
 | K-Desktop | Windows automation: shortcuts, macros, menus and voice |
 | K-Movies | Movie catalog with a player, TMDb and Letterboxd |
@@ -21,7 +20,6 @@
 | MSFS Hub | Companion website for flying in MSFS: checklists, manuals and charts |
 | Music Hero | Guitar Hero on your desktop with the songs you already have |
 | Radio Slop | Radio station generated locally by AI |
-| Silicon Reef | Realistic aquarium where every fish is a process on your PC (in development) |
 | SteamlessController | Fork: the Steam Controller as a regular gamepad, without Steam |
 
 ## 42 School
