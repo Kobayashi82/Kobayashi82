@@ -11,7 +11,6 @@
 | GPU Swap | Turnos de GPU para los programas de IA del PC (en desarrollo) |
 | K-Desktop | Automatización de Windows: atajos, macros, menús y voz |
 | K-Movies | Catálogo de películas con reproductor, TMDb y Letterboxd |
-| K-Radar | Radar de amigos en Android: dónde están y aviso al estar cerca (en desarrollo) |
 | K-Scale | Báscula Rowenta Goodvibes en Windows por Bluetooth |
 | KobaNet | El VPS como puerta de casa: encender el PC y entrar a tus servicios |
 | Lander | Mascota de escritorio: un módulo lunar que aterriza en tus ventanas |
