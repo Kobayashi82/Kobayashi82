@@ -6,6 +6,7 @@
 | --- | --- |
 | Anyone | Juego narrativo por mensajes en tiempo real con IA local (en desarrollo) |
 | AutoTrim | Trim automático para MSFS 2020 con Arduino (en desarrollo) |
+| BodyLink | Tu cuerpo como mando: jugar andando en la cinta (idea) |
 | Dictator | Dictado por voz sin conexión para Windows |
 | Echo | Compañero de IA local con cara, voz y conversación |
 | GPU Swap | Turnos de GPU para los programas de IA del PC (en desarrollo) |

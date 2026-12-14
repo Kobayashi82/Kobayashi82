@@ -6,6 +6,7 @@
 | --- | --- |
 | Anyone | Real-time narrative messaging game with local AI (in development) |
 | AutoTrim | Automatic trim for MSFS 2020 with Arduino (in development) |
+| BodyLink | Your body as the controller: play by walking on the treadmill (idea) |
 | Dictator | Offline voice dictation for Windows |
 | Echo | Local AI companion with a face, voice and conversation |
 | GPU Swap | GPU turns for the AI programs on your PC (in development) |
