@@ -15,7 +15,6 @@
 | K-Fitness | Exercise, weight, blood pressure and food, with nudges to leave the chair |
 | KobaNet | Your VPS as the front door: wake the PC and reach your services |
 | Lander | Desktop pet: a lunar lander that lands on your windows |
-| Launch Manager | Program launcher for MSFS 2020 (in development) |
 | Mission Control | Remote control of Kerbal Space Program from the browser (in development) |
 | MSFS Hub | Companion website for flying in MSFS: checklists, manuals and charts |
 | Music Hero | Guitar Hero on your desktop with the songs you already have |
