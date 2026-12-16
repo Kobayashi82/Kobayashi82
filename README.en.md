@@ -13,7 +13,6 @@
 | K-Desktop | Windows automation: shortcuts, macros, menus and voice |
 | K-Movies | Movie catalog with a player, TMDb and Letterboxd |
 | K-Fitness | Exercise, weight, blood pressure and food, with nudges to leave the chair |
-| K-Scale | Rowenta Goodvibes scale on Windows over Bluetooth |
 | KobaNet | Your VPS as the front door: wake the PC and reach your services |
 | Lander | Desktop pet: a lunar lander that lands on your windows |
 | Launch Manager | Program launcher for MSFS 2020 (in development) |

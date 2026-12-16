@@ -13,7 +13,6 @@
 | K-Desktop | Automatización de Windows: atajos, macros, menús y voz |
 | K-Movies | Catálogo de películas con reproductor, TMDb y Letterboxd |
 | K-Fitness | Ejercicio, peso, tensión y comida, con avisos para levantarse de la silla |
-| K-Scale | Báscula Rowenta Goodvibes en Windows por Bluetooth |
 | KobaNet | El VPS como puerta de casa: encender el PC y entrar a tus servicios |
 | Lander | Mascota de escritorio: un módulo lunar que aterriza en tus ventanas |
 | Launch Manager | Lanzador de programas para MSFS 2020 (en desarrollo) |
