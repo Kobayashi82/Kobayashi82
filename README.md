@@ -4,11 +4,11 @@
 
 | Proyecto | Descripción |
 | --- | --- |
-| Anyone | Juego narrativo por mensajes en tiempo real con IA local (en desarrollo) |
-| BodyLink | Tu cuerpo como mando: jugar andando en la cinta (en desarrollo) |
+| Anyone | Juego narrativo por mensajes en tiempo real con IA local (parado) |
+| BodyLink | Tu cuerpo como mando: jugar andando en la cinta |
 | Dictator | Dictado por voz sin conexión para Windows |
 | Echo | Compañero de IA local con cara, voz y conversación |
-| GPU Swap | Turnos de GPU para los programas de IA del PC (en desarrollo) |
+| GPU Swap | Turnos de GPU para los programas de IA del PC |
 | K-Desktop | Automatización de Windows: atajos, macros, menús y voz |
 | K-Movies | Catálogo de películas con reproductor, TMDb y Letterboxd |
 | K-Fitness | Ejercicio, peso, tensión y comida, con avisos para levantarse de la silla |

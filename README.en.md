@@ -4,11 +4,11 @@
 
 | Project | Description |
 | --- | --- |
-| Anyone | Real-time narrative messaging game with local AI (in development) |
-| BodyLink | Your body as the controller: play by walking on the treadmill (in development) |
+| Anyone | Real-time narrative messaging game with local AI (on hold) |
+| BodyLink | Your body as the controller: play by walking on the treadmill |
 | Dictator | Offline voice dictation for Windows |
 | Echo | Local AI companion with a face, voice and conversation |
-| GPU Swap | GPU turns for the AI programs on your PC (in development) |
+| GPU Swap | GPU turns for the AI programs on your PC |
 | K-Desktop | Windows automation: shortcuts, macros, menus and voice |
 | K-Movies | Movie catalog with a player, TMDb and Letterboxd |
 | K-Fitness | Exercise, weight, blood pressure and food, with nudges to leave the chair |
