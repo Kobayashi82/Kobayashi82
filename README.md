@@ -12,6 +12,7 @@
 | K-Desktop | Automatización de Windows: atajos, macros, menús y voz |
 | K-Movies | Catálogo de películas con reproductor, TMDb y Letterboxd |
 | K-Fitness | Ejercicio, peso, tensión y comida, con avisos para levantarse de la silla |
+| K-Lab | Todos los programas de IA del PC en un sitio: gestor, gráfica y laboratorio (en desarrollo) |
 | KobaNet | El VPS como puerta de casa: encender el PC y entrar a tus servicios |
 | Lander | Mascota de escritorio: un módulo lunar que aterriza en tus ventanas |
 | Mission Control | Control remoto de Kerbal Space Program desde el navegador (en desarrollo) |
